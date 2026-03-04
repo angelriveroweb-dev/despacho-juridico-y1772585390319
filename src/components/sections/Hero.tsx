@@ -32,7 +32,7 @@ export function Hero() {
                         <div className="flex items-center gap-4 mb-10 overflow-hidden">
                             <div className="h-[1px] w-12 bg-[#D4AF37]"></div>
                             <p className="text-[#D4AF37] font-sans text-xs tracking-[0.4em] uppercase font-bold active-badge whitespace-nowrap">
-                                Despacho Jurídico y Asociados
+                                Despacho Jurídico y Asociados Lic. Alonso
                             </p>
                         </div>
 

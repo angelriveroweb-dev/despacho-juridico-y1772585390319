@@ -15,8 +15,9 @@ export function Navbar() {
     return (
         <nav className="fixed top-0 left-0 right-0 z-40 bg-[#030303]/90 backdrop-blur-sm border-b border-white/5">
             <div className="container mx-auto px-6 h-24 flex items-center justify-between">
-                <a href="#" className="text-2xl font-display font-bold tracking-wider text-white">
-                    ESCOBAR <span className="text-[#C6A87C]">&</span> ASOC.
+                <a href="#" className="text-xl font-display font-bold tracking-wider text-white leading-tight">
+                    DESPACHO JURÍDICO <span className="text-[#C6A87C]">y</span> ASOC.<br/>
+                    <span className="text-sm font-light">LIC. ALONSO</span>
                 </a>
 
                 {/* Desktop Menu */}
